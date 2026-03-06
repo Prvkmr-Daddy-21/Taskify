@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taskify • Smart Todo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+    <div class="todo-app">
+
+        <div class="header">
+            <h1>✓ Taskify</h1>
+
+            <div class="mode-toggle">
+                <span id="lightBtn" class="active-mode">☀️ Light</span>
+                <span id="darkBtn">🌙 Dark</span>
+            </div>
+
+        </div>
+
+
+        <div class="add-task">
+            <input id="task" placeholder="Add a task...">
+            <button id="addBtn">+ Add</button>
+        </div>
+
+
+        <div class="filter-bar">
+            <button class="filter-btn active" data-filter="all">📋 All</button>
+            <button class="filter-btn" data-filter="pending">⏳ Pending</button>
+            <button class="filter-btn" data-filter="completed">✅ Completed</button>
+        </div>
+
+
+        <div class="stats">
+            <span id="itemsLeft">0 pending</span>
+            <span id="total">0 total</span>
+        </div>
+
+
+        <ul class="task-list"></ul>
+
+
+        <footer>
+            <button class="clear-btn">Clear All</button>
+            <span>Auto saved</span>
+        </footer>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
